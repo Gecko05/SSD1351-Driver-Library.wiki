@@ -1,3 +1,3 @@
-# Welcome to the SSD1351-Driver-Library wiki!
+### Topics
 
-### Initializing Display
+Initializing the display
