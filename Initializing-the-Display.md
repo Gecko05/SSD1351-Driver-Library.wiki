@@ -1,0 +1,1 @@
+To initialize the display make a call to SSD1351_init()
